@@ -71,7 +71,8 @@ const PERSONAL_PROJECTS = [
 ];
 
 const EXPERIENCE = [
-  { role: "Software Engineer", company: "NetFoundry", period: "2019 – Present", desc: <>Worked with our lead front-end engineer on a cloud-native zero-trust networking platform. Architecting modular Angular systems, optimising REST API integrations, and maintaining high system reliability through observability tooling. Contributed to our Open Source project: <a target="_blank" className="text-sage-dark hover:opacity-75" href="https://github.com/openziti/ziti-console">ziti-console</a></> },
+  { role: "Senior Software Engineer", company: "Nitro Software", period: "2026 – Present", desc: "Driving eSign feature development and a ground-up revamp of the document fields experience, while leading an accessibility overhaul to bring the product in line with modern standards." },
+  { role: "Software Engineer", company: "NetFoundry", period: "2019 – 2026", desc: <>Worked with our lead front-end engineer on a cloud-native zero-trust networking platform. Architecting modular Angular systems, optimising REST API integrations, and maintaining high system reliability through observability tooling. Contributed to our Open Source project: <a target="_blank" className="text-sage-dark hover:opacity-75" href="https://github.com/openziti/ziti-console">ziti-console</a></> },
   { role: "Associate Software Engineer", company: "Red Ventures", period: "2018 – 2019", desc: "Built internal Auth0 authentication tooling and led observability rollout across ~90% of applications, partnering with cross-functional teams to standardise monitoring practices." },
   { role: "Network Operations Center Engineer", company: "Red Ventures", period: "2016 – 2018", desc: "Maintained performance for large-scale systems through 24/7 monitoring and rapid incident response — building the reliability-first mindset that underpins my engineering approach today." },
 ];
@@ -323,7 +324,7 @@ export default function App() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
           <FadeIn delay={0.1}>
             <p className="text-[#555] leading-[1.9] text-[0.95rem]">
-              I'm a product-oriented software engineer with 7+ years of experience building and scaling user-facing applications in enterprise SaaS environments. I specialise in Angular and TypeScript, with a deep appreciation for clean architecture and reliable systems.
+              I'm a product-oriented software engineer with 7+ years of experience building and scaling user-facing applications in enterprise SaaS environments. I work across both React and Angular with TypeScript throughout, with a deep appreciation for clean architecture and reliable systems.
             </p>
             <p className="text-[#555] leading-[1.9] text-[0.95rem] mt-4">
               My background spans front-end engineering, observability, and developer tooling — shaped by an early career in network operations that gave me a reliability-first perspective I bring to every product I touch.

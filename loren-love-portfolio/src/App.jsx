@@ -2,9 +2,16 @@ import { useState, useEffect, useRef } from "react";
 
 const NAV = ["About", "Projects", "Experience", "Contact"];
 
-const SKILLS = ["React", "React Native", "Angular", "TypeScript", "n8n", "Elasticsearch", "RxJS", "NgRx", "Node.js", "Expo", "Supabase", "Jest", "Cypress", "Grafana", "REST APIs", "Auth0", "CI/CD", "Python", "Rust"];
+const SKILLS = ["React", "React Native", "Angular", "TypeScript", "Accessibility", "n8n", "Elasticsearch", "RxJS", "NgRx", "Node.js", "Expo", "Supabase", "Jest", "Cypress", "Grafana", "REST APIs", "Auth0", "CI/CD", "Python", "Rust"];
 
 const PROFESSIONAL_PROJECTS = [
+  {
+    title: "eSign Accessibility Overhaul",
+    company: "Nitro Software — eSign & Documents",
+    desc: "Led a ground-up accessibility overhaul of the enterprise eSign experience alongside a revamp of the document fields flow — lifting accessibility ratings to 100%.",
+    tags: ["Accessibility", "React", "Angular", "TypeScript"],
+    stat: "100% a11y rating",
+  },
   {
     title: "Modular UI Architecture",
     company: "NetFoundry — Cloud-native Networking",
@@ -71,7 +78,7 @@ const PERSONAL_PROJECTS = [
 ];
 
 const EXPERIENCE = [
-  { role: "Senior Software Engineer", company: "Nitro Software", period: "2026 – Present", desc: "Driving eSign feature development and a ground-up revamp of the document fields experience, while leading an accessibility overhaul to bring the product in line with modern standards." },
+  { role: "Senior Software Engineer", company: "Nitro Software", period: "2026 – Present", desc: "Driving eSign feature development and a ground-up revamp of the document fields experience, and leading an accessibility overhaul that lifted enterprise eSign accessibility ratings to 100%." },
   { role: "Software Engineer", company: "NetFoundry", period: "2019 – 2026", desc: <>Worked with our lead front-end engineer on a cloud-native zero-trust networking platform. Architecting modular Angular systems, optimising REST API integrations, and maintaining high system reliability through observability tooling. Contributed to our Open Source project: <a target="_blank" className="text-sage-dark hover:opacity-75" href="https://github.com/openziti/ziti-console">ziti-console</a></> },
   { role: "Associate Software Engineer", company: "Red Ventures", period: "2018 – 2019", desc: "Built internal Auth0 authentication tooling and led observability rollout across ~90% of applications, partnering with cross-functional teams to standardise monitoring practices." },
   { role: "Network Operations Center Engineer", company: "Red Ventures", period: "2016 – 2018", desc: "Maintained performance for large-scale systems through 24/7 monitoring and rapid incident response — building the reliability-first mindset that underpins my engineering approach today." },
